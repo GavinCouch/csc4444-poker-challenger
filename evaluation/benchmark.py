@@ -27,6 +27,7 @@ TEAM_REVISIONS = {
 DEFAULT_CANDIDATE = "bot.strategy:PokerBot"
 FIELDS = {
     "cookoff": ("team-main", "team-v2", "tight", "loose", "pressure"),
+    "nine-seat": ("team-main", "team-v2", "tight", "tight", "loose", "loose", "pressure", "caller"),
     "duel-main": ("team-main",),
     "duel-v2": ("team-v2",),
     "mixed": ("caller", "tight", "loose", "pressure", "tight"),
@@ -241,9 +242,11 @@ def play_match(module, seed, seat, entrants, max_hands, sources):
     }
 
 
-def run_seed(seed, *, engine_path, field, candidate, control, max_hands, sources, only, duel=None):
+def run_seed(seed, *, engine_path, field, candidate, control, max_hands, sources, only, duel=None, shuffle_opponents=False):
     module = load_engine(engine_path)
-    opponents = (duel,) if duel else FIELDS[field]
+    opponents = list((duel,) if duel else FIELDS[field])
+    if shuffle_opponents:
+        random.Random(f"opponent-order/{seed}").shuffle(opponents)
     records = []
     for seat in range(len(opponents) + 1):
         for variant, entrant in (("candidate", candidate), ("control", control)):
@@ -309,10 +312,16 @@ def summarize(records):
     for r in records:
         paired.setdefault((r["seed"], r["seat"]), {})[r["variant"]] = r
     differences = {}
+    win_differences = {}
     for (seed, _seat), pair in paired.items():
         delta = pair["candidate"]["ending_chips"] - pair["control"]["ending_chips"]
         differences.setdefault(seed, []).append(delta)
+        first_delta = 100 * (pair["candidate"]["first_share"] - pair["control"]["first_share"])
+        win_differences.setdefault(seed, []).append(first_delta)
     seed_means = [statistics.mean(deltas) for deltas in differences.values()]
+    first_means = [statistics.mean(block) for block in win_differences.values()]
+    summary["paired_first_place_gain_pp"] = round(statistics.mean(first_means), 2)
+    summary["paired_first_place_gain_pp_95pct"] = bootstrap_interval(first_means)
     summary["paired_mean_chip_gain"] = round(statistics.mean(seed_means), 2)
     if len(seed_means) >= 2:
         summary["paired_chip_gain_seed_bootstrap_95pct"] = bootstrap_interval(seed_means)
@@ -333,6 +342,8 @@ def main():
     field_args.add_argument("--duel", metavar="module:Class", help="Compare candidate with another bot, swapping seats")
     parser.add_argument("--seed", type=int, default=8100, help="First integer deck seed")
     parser.add_argument("--seeds", type=int, default=8, help="Independent deck seeds, six seat rotations each")
+    parser.add_argument("--shuffle-opponents", action="store_true",
+                        help="Permute the opponent order once per seed before rotating seats")
     parser.add_argument("--hands", type=int, default=100, help="Match hand cap (official default 100)")
     parser.add_argument("--jobs", type=int, default=1)
     parser.add_argument("--output", type=Path, help="Save per-match records and summary as JSON")
@@ -374,7 +385,7 @@ def main():
         expected = (field_name, args.control, args.seed, args.seeds, args.hands, engine_hash)
         actual = (previous["field"], previous["control"], previous["first_seed"], previous["seeds"],
                   previous["settings"]["max_hands"], previous["engine_sha256"])
-        if expected != actual:
+        if expected != actual or args.shuffle_opponents != previous["settings"].get("shuffle_opponents", False):
             parser.error("Saved control differs in field, control, seed range, hand cap, or engine")
         cached = [r for r in previous["matches"] if r["variant"] == "control"]
         slots = {(r["seed"], r["seat"]) for r in cached}
@@ -384,7 +395,8 @@ def main():
             parser.error("Saved controls are incomplete")
     runner = partial(run_seed, engine_path=engine_path, field=args.field, candidate=args.candidate,
                      control=args.control, max_hands=args.hands, sources=sources,
-                     only="candidate" if args.reuse_control else args.only, duel=args.duel)
+                     only="candidate" if args.reuse_control else args.only, duel=args.duel,
+                     shuffle_opponents=args.shuffle_opponents)
     seeds = range(args.seed, args.seed + args.seeds)
     if args.jobs == 1:
         blocks = list(map(runner, seeds))
@@ -404,7 +416,7 @@ def main():
                            (set(opponents) | {args.candidate, args.control}) & TEAM_REVISIONS.keys()},
         "field": field_name, "opponents": opponents, "candidate": args.candidate,
         "control": args.control, "first_seed": args.seed, "seeds": args.seeds,
-        "settings": {"max_hands": args.hands, "starting_stack": 1000, "small_blind": 10, "big_blind": 20},
+        "settings": {"shuffle_opponents": args.shuffle_opponents, "max_hands": args.hands, "starting_stack": 1000, "small_blind": 10, "big_blind": 20},
         "summary": summarize(records), "matches": records,
         "candidate_table_standings": table_standings([r for r in records if r["variant"] == "candidate"]),
     }

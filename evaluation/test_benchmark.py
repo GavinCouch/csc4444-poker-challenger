@@ -12,6 +12,7 @@ class MatchedDeckTest(TestCase):
         records = run_seed(
             77, engine_path=Path(os.environ["CSC4444_ENGINE"]) / "app" / "engine.py",
             field="mixed", candidate="loose", control="loose", max_hands=10, sources={}, only=None,
+            shuffle_opponents=True,
         )
         self.assertEqual(len(records), 12)
         for a, b in zip(records[::2], records[1::2]):
@@ -20,7 +21,9 @@ class MatchedDeckTest(TestCase):
             self.assertEqual(a["final_stacks"], b["final_stacks"])
             self.assertEqual(sum(a["final_stacks"]), 6000)
             self.assertEqual(a["hero_rejected_actions"], 0)
-        self.assertEqual(summarize(records)["paired_mean_chip_gain"], 0)
+        summary = summarize(records)
+        self.assertEqual(summary["paired_mean_chip_gain"], 0)
+        self.assertEqual(summary["paired_first_place_gain_pp"], 0)
 
     def test_candidate_rejection_is_visible(self):
         with patch.object(Baseline, "decide", return_value={"action": "raise", "amount": -1}):
