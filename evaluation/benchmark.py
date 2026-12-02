@@ -151,10 +151,15 @@ def policy(name, player_id, seed, sources):
     return getattr(importlib.import_module(module), cls)(player_id, seed=seed)
 
 
-def candidate_digest():
+def candidate_digest(policy=DEFAULT_CANDIDATE):
     path = Path(__file__).resolve().parents[1] / "bot"
     digest = hashlib.sha256()
-    for name in ("strategy.py", "equity.py", "equity.c"):
+    names = ["strategy.py", "equity.py", "equity.c"]
+    if policy == "bot.tournament:TournamentBot":
+        names.extend(["callers.py", "tournament.py"])
+    elif policy != "bot.strategy:PokerBot":
+        return None
+    for name in names:
         source = path / name
         if not source.is_file():
             return None
@@ -375,7 +380,7 @@ def main():
             digest.update(source.name.encode() + b"\0" + source.read_bytes() + b"\0")
         if digest.hexdigest() != TEAM_REVISIONS[name][1]:
             parser.error(f"{name} source differs from tested revision {TEAM_REVISIONS[name][0]}")
-    policy_hash = candidate_digest() if DEFAULT_CANDIDATE in needed else None
+    policy_hash = candidate_digest(args.candidate) if args.only != "control" else None
     engine_hash = hashlib.sha256(engine_path.read_bytes()).hexdigest()
     cached = []
     if args.reuse_control:
@@ -404,7 +409,7 @@ def main():
         with ProcessPoolExecutor(max_workers=args.jobs) as pool:
             blocks = list(pool.map(runner, seeds))
     records = [record for block in blocks for record in block] + cached
-    if policy_hash and candidate_digest() != policy_hash:
+    if policy_hash and candidate_digest(args.candidate) != policy_hash:
         raise RuntimeError("Candidate code changed during this run; rerun from the intended revision")
     result = {
         "candidate_source_sha256": policy_hash,
