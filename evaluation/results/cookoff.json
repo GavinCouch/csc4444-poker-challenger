@@ -1,0 +1,2314 @@
+{
+  "candidate_source_sha256": "0c1294efe73caf9a450cfe4a22c61368e9b07c91cc6e1adeb4b2045e35fd60a1",
+  "python_version": "3.14.7",
+  "treys_version": "0.1.8",
+  "upstream": "https://github.com/binaya07/ai-poker-server",
+  "reference_revision": "0382d601433e2ea20939ee89358300232734aca7",
+  "engine_sha256": "f1b1937f94d870e5afab27d29444d4aecb296b795955f08edcc4cec163c56e59",
+  "team_revisions": {
+    "team-main": "f36b59a15245dc745a8c2c8865face88cbb7b52b",
+    "team-v2": "c50326c9b5601cf05f53cdbba48d714a10265fd2"
+  },
+  "field": "cookoff",
+  "opponents": [
+    "team-main",
+    "team-v2",
+    "tight",
+    "loose",
+    "pressure"
+  ],
+  "candidate": "bot.strategy:PokerBot",
+  "control": "tight",
+  "first_seed": 23000,
+  "seeds": 12,
+  "settings": {
+    "max_hands": 100,
+    "starting_stack": 1000,
+    "small_blind": 10,
+    "big_blind": 20
+  },
+  "summary": {
+    "candidate": {
+      "sole_firsts": 22,
+      "joint_firsts": 0,
+      "first_share_pct_seed_bootstrap_95pct": [
+        20.83,
+        40.28
+      ],
+      "matches": 72,
+      "mean_ending_chips": 1453.62,
+      "first_share_pct": 30.56,
+      "bust_pct": 66.67,
+      "five_second_timeouts": 0,
+      "rejected_actions": 0,
+      "decisions": 6349,
+      "max_decision_seconds": 0.001468
+    }
+  },
+  "matches": [
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        4126,
+        0,
+        0,
+        1874,
+        0,
+        0
+      ],
+      "ending_chips": 4126,
+      "chip_profit": 3126,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 130,
+      "max_decision_seconds": 0.000672,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        4132,
+        1868,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 49,
+      "max_decision_seconds": 0.000305,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        4544,
+        0,
+        1456,
+        0
+      ],
+      "ending_chips": 4544,
+      "chip_profit": 3544,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 131,
+      "max_decision_seconds": 0.000525,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 6000,
+      "chip_profit": 5000,
+      "first_share": 1.0,
+      "hands_at_table": 74,
+      "decisions": 105,
+      "max_decision_seconds": 0.000394,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        5930,
+        70,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 81,
+      "max_decision_seconds": 0.000538,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23000,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        1783,
+        0,
+        0,
+        0,
+        0,
+        4217
+      ],
+      "ending_chips": 4217,
+      "chip_profit": 3217,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 259,
+      "max_decision_seconds": 0.000334,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        6000,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 88,
+      "decisions": 57,
+      "max_decision_seconds": 0.001468,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        3828,
+        0,
+        0,
+        2172,
+        0
+      ],
+      "ending_chips": 3828,
+      "chip_profit": 2828,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 136,
+      "max_decision_seconds": 0.000373,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        6000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 88,
+      "decisions": 10,
+      "max_decision_seconds": 0.000397,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 50,
+      "decisions": 61,
+      "max_decision_seconds": 0.000329,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        1190,
+        0,
+        0,
+        4810,
+        0
+      ],
+      "ending_chips": 4810,
+      "chip_profit": 3810,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 105,
+      "max_decision_seconds": 0.000298,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23001,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        6000,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 23,
+      "decisions": 10,
+      "max_decision_seconds": 0.000343,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        2330,
+        0,
+        0,
+        0,
+        3670,
+        0
+      ],
+      "ending_chips": 2330,
+      "chip_profit": 1330,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 148,
+      "max_decision_seconds": 0.000464,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        5247,
+        753,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 58,
+      "max_decision_seconds": 0.000517,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        2969,
+        0,
+        0,
+        0,
+        0,
+        3031
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 9,
+      "max_decision_seconds": 0.000264,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        3220,
+        2780,
+        0
+      ],
+      "ending_chips": 3220,
+      "chip_profit": 2220,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 298,
+      "max_decision_seconds": 0.000537,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 57,
+      "decisions": 61,
+      "max_decision_seconds": 0.000381,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23002,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        6000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 79,
+      "decisions": 155,
+      "max_decision_seconds": 0.000339,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        3974,
+        0,
+        2026
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 90,
+      "max_decision_seconds": 0.000344,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        4338,
+        1662,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 21,
+      "max_decision_seconds": 0.000447,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        3884,
+        2116
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 168,
+      "max_decision_seconds": 0.000444,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 79,
+      "decisions": 33,
+      "max_decision_seconds": 0.00026,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 81,
+      "decisions": 5,
+      "max_decision_seconds": 0.000223,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23003,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6000
+      ],
+      "ending_chips": 6000,
+      "chip_profit": 5000,
+      "first_share": 1.0,
+      "hands_at_table": 36,
+      "decisions": 73,
+      "max_decision_seconds": 0.000391,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        3310,
+        0,
+        2690
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 22,
+      "max_decision_seconds": 0.000231,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 70,
+      "decisions": 156,
+      "max_decision_seconds": 0.000526,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        3565,
+        0,
+        0,
+        2435
+      ],
+      "ending_chips": 3565,
+      "chip_profit": 2565,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 143,
+      "max_decision_seconds": 0.00024,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        1471,
+        0,
+        0,
+        4529,
+        0,
+        0
+      ],
+      "ending_chips": 4529,
+      "chip_profit": 3529,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 144,
+      "max_decision_seconds": 0.000388,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        479,
+        0,
+        5521,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 128,
+      "max_decision_seconds": 0.000492,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23004,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 73,
+      "decisions": 10,
+      "max_decision_seconds": 0.000272,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        4280,
+        0,
+        0,
+        1720,
+        0,
+        0
+      ],
+      "ending_chips": 4280,
+      "chip_profit": 3280,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 148,
+      "max_decision_seconds": 0.000348,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        4891,
+        0,
+        0,
+        0,
+        1109,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 52,
+      "max_decision_seconds": 0.000241,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        2260,
+        0,
+        0,
+        3740
+      ],
+      "ending_chips": 2260,
+      "chip_profit": 1260,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 133,
+      "max_decision_seconds": 0.000483,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 63,
+      "decisions": 30,
+      "max_decision_seconds": 0.000225,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 30,
+      "decisions": 58,
+      "max_decision_seconds": 0.000226,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23005,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 58,
+      "decisions": 34,
+      "max_decision_seconds": 0.000283,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        1576,
+        4424,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 45,
+      "max_decision_seconds": 0.000416,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        6000,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 46,
+      "decisions": 23,
+      "max_decision_seconds": 0.000348,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        5343,
+        0,
+        0,
+        0,
+        0,
+        657
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 12,
+      "max_decision_seconds": 0.000285,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 72,
+      "decisions": 109,
+      "max_decision_seconds": 0.000245,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        6000,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 78,
+      "decisions": 121,
+      "max_decision_seconds": 0.000379,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23006,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 54,
+      "decisions": 39,
+      "max_decision_seconds": 0.000284,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        4880,
+        0,
+        0,
+        1120,
+        0,
+        0
+      ],
+      "ending_chips": 4880,
+      "chip_profit": 3880,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 135,
+      "max_decision_seconds": 0.000221,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        6000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 64,
+      "decisions": 41,
+      "max_decision_seconds": 0.000221,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        888,
+        4156,
+        0,
+        0,
+        956
+      ],
+      "ending_chips": 4156,
+      "chip_profit": 3156,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 148,
+      "max_decision_seconds": 0.000306,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        6000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 9,
+      "decisions": 4,
+      "max_decision_seconds": 0.000266,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 61,
+      "decisions": 70,
+      "max_decision_seconds": 0.000501,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23007,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        6000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 29,
+      "decisions": 42,
+      "max_decision_seconds": 0.000272,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        6000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 55,
+      "decisions": 54,
+      "max_decision_seconds": 0.000369,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        1733,
+        3688,
+        0,
+        0,
+        579,
+        0
+      ],
+      "ending_chips": 3688,
+      "chip_profit": 2688,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 148,
+      "max_decision_seconds": 0.000283,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 68,
+      "decisions": 133,
+      "max_decision_seconds": 0.000378,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        4814,
+        0,
+        1186,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 41,
+      "max_decision_seconds": 0.00035,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 63,
+      "decisions": 72,
+      "max_decision_seconds": 0.000412,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23008,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        1112,
+        0,
+        4888
+      ],
+      "ending_chips": 4888,
+      "chip_profit": 3888,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 177,
+      "max_decision_seconds": 0.000383,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        4316,
+        0,
+        0,
+        1684,
+        0,
+        0
+      ],
+      "ending_chips": 4316,
+      "chip_profit": 3316,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 141,
+      "max_decision_seconds": 0.00035,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        5892,
+        0,
+        0,
+        0,
+        108,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 18,
+      "max_decision_seconds": 0.000319,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        232,
+        0,
+        5768
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 21,
+      "max_decision_seconds": 0.000277,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        6000,
+        0,
+        0
+      ],
+      "ending_chips": 6000,
+      "chip_profit": 5000,
+      "first_share": 1.0,
+      "hands_at_table": 69,
+      "decisions": 92,
+      "max_decision_seconds": 0.000428,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 61,
+      "decisions": 48,
+      "max_decision_seconds": 0.000172,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23009,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        1276,
+        4724,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 40,
+      "max_decision_seconds": 0.000277,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        6000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 42,
+      "decisions": 7,
+      "max_decision_seconds": 0.000385,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        1399,
+        4601
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 13,
+      "max_decision_seconds": 0.000239,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        6000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 63,
+      "decisions": 94,
+      "max_decision_seconds": 0.000329,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        4050,
+        1950,
+        0
+      ],
+      "ending_chips": 4050,
+      "chip_profit": 3050,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 223,
+      "max_decision_seconds": 0.000315,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        6000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 44,
+      "decisions": 19,
+      "max_decision_seconds": 0.00029,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23010,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        910,
+        0,
+        0,
+        5090
+      ],
+      "ending_chips": 5090,
+      "chip_profit": 4090,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 137,
+      "max_decision_seconds": 0.000236,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 0,
+      "entrants": [
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure"
+      ],
+      "final_stacks": [
+        6000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ending_chips": 6000,
+      "chip_profit": 5000,
+      "first_share": 1.0,
+      "hands_at_table": 62,
+      "decisions": 163,
+      "max_decision_seconds": 0.000528,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 1,
+      "entrants": [
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        3850,
+        2150,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 66,
+      "max_decision_seconds": 0.000388,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 2,
+      "entrants": [
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2",
+        "tight"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        3966,
+        2034,
+        0,
+        0
+      ],
+      "ending_chips": 3966,
+      "chip_profit": 2966,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 268,
+      "max_decision_seconds": 0.000504,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 3,
+      "entrants": [
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main",
+        "team-v2"
+      ],
+      "final_stacks": [
+        680,
+        0,
+        0,
+        0,
+        0,
+        5320
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 60,
+      "max_decision_seconds": 0.000278,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 4,
+      "entrants": [
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        0,
+        0,
+        0,
+        3918,
+        2082
+      ],
+      "ending_chips": 3918,
+      "chip_profit": 2918,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 210,
+      "max_decision_seconds": 0.000286,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 23011,
+      "seat": 5,
+      "entrants": [
+        "team-main",
+        "team-v2",
+        "tight",
+        "loose",
+        "pressure",
+        "bot.strategy:PokerBot"
+      ],
+      "final_stacks": [
+        0,
+        4557,
+        0,
+        1443,
+        0,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 100,
+      "decisions": 4,
+      "max_decision_seconds": 0.00022,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    }
+  ],
+  "candidate_table_standings": {
+    "bot.strategy:PokerBot": {
+      "seat_finishes": 72,
+      "first_share_pct": 30.56,
+      "mean_ending_chips": 1453.62
+    },
+    "team-main": {
+      "seat_finishes": 72,
+      "first_share_pct": 6.94,
+      "mean_ending_chips": 567.51
+    },
+    "team-v2": {
+      "seat_finishes": 72,
+      "first_share_pct": 31.94,
+      "mean_ending_chips": 1809.58
+    },
+    "tight": {
+      "seat_finishes": 72,
+      "first_share_pct": 13.89,
+      "mean_ending_chips": 1076.38
+    },
+    "loose": {
+      "seat_finishes": 72,
+      "first_share_pct": 11.11,
+      "mean_ending_chips": 664.75
+    },
+    "pressure": {
+      "seat_finishes": 72,
+      "first_share_pct": 5.56,
+      "mean_ending_chips": 428.15
+    }
+  }
+}
