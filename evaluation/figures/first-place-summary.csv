@@ -1,0 +1,16 @@
+study,policy,matches,deck_seeds,first_place_credits,first_share_pct,reference_first_place_credits,reference_first_share_pct,measure,estimate,ci95_low,ci95_high,mean_final_chips
+Six-seat standings,TournamentBot,288,48,91,31.597,,,First-place share (%),31.597,26.389,37.153,1347.99
+Six-seat standings,Matin’s V2,288,48,69,23.958,,,First-place share (%),23.958,19.444,28.472,1442.806
+Six-seat standings,Loose,288,48,36,12.5,,,First-place share (%),12.5,7.986,17.708,736.076
+Six-seat standings,Pressure,288,48,36,12.5,,,First-place share (%),12.5,9.028,15.972,777.448
+Six-seat standings,Tight,288,48,34,11.806,,,First-place share (%),11.806,8.333,15.625,1179.309
+Six-seat standings,Original Monte Carlo,288,48,22,7.639,,,First-place share (%),7.639,4.861,10.417,516.372
+Nine-seat standings (per seat),TournamentBot,108,12,26,24.074,,,First-place share (%),24.074,15.741,32.407,1603.88
+Nine-seat standings (per seat),Matin’s V2,108,12,24,22.222,,,First-place share (%),22.222,16.667,27.778,1948.12
+Nine-seat standings (per seat),Loose,216,12,22,10.185,,,First-place share (%),10.185,8.333,12.5,812.889
+Nine-seat standings (per seat),Pressure,108,12,10,9.259,,,First-place share (%),9.259,4.63,13.889,778.111
+Nine-seat standings (per seat),Original Monte Carlo,108,12,9,8.333,,,First-place share (%),8.333,3.704,12.963,796.028
+Nine-seat standings (per seat),Tight,216,12,16,7.407,,,First-place share (%),7.407,5.093,9.722,1076.736
+Nine-seat standings (per seat),Caller,108,12,1,0.926,,,First-place share (%),0.926,0.0,2.778,94.611
+Six-seat table,TournamentBot,288,48,91,31.597,86,29.861,Paired change (percentage points),1.736,-4.167,7.639,
+Nine-seat table,TournamentBot,108,12,26,24.074,29,26.852,Paired change (percentage points),-2.778,-12.037,5.556,

@@ -34,6 +34,25 @@ In the direct six-player cook-off, all three team implementations shared a table
 
 The pressure ablation points to a specific limitation. Discounting weak hands after a large bet improved the mixed-table result. Against the lineup with two frequent overbettors, the uniform-draw version won more often and accumulated more chips. After reviewing this result, we tested two separate attempts to widen estimated ranges after repeated pot-sized or larger wagers. On development seeds, they won 15/48 and 13/48 pressure matches versus the frozen policy’s 21/48. Neither change entered the release.
 
+## Replay the two challengers on class decisions
+
+The replay compares the original challenger (`--policy original`, the replay default) and its tournament successor (`--policy tournament`). Across the two team-supplied captures, 186 snapshots showed the selected seat to act. Its own pocket could be recovered at 102 distinct turns in 24 hands of the 667-snapshot capture. The 2,593-snapshot capture contained eight turns for the same exact seat ID, with no recoverable pocket. Seats with other IDs were excluded.
+
+Each policy received the same observed public history, the board at that turn and the acting seat’s own two cards. We ran seeds 0–31 at each eligible turn. In 3,264 paired choices, the policies selected different action types 857 times and the same action with a different raise target 322 times. The remaining 2,085 choices matched exactly. A repeated seed measures simulation variability at a fixed decision. Showdown visibility selects which turns can be reconstructed, and a changed action could alter the rest of the hand. These counts cannot estimate tournament winnings.
+
+| Small-capture decision | Original challenger, 32 seeds | Tournament successor, 32 seeds |
+| --- | --- | --- |
+| Hand 57 river, line 626, pot 816 | Raised 32 times, street target 741–798 | Checked 31 times and raised once to 351 |
+| Hand 58 flop and turn, lines 634 and 637 | Folded at both turns on every seed | Folded at both turns on every seed |
+| Hand 61 flop and turn, lines 663 and 665 | Folded at both turns on every seed | Folded at both turns on every seed |
+
+The historical player bet 612 at line 626 and an opponent called. This gives one observed outcome for the historical size. Each replay starts at the observed decision, including turns that a replayed policy would have folded before reaching. To reproduce these five decisions with the privately held 667-snapshot capture, run both commands from the project root.
+
+```sh
+.venv/bin/python -m analysis.replay /path/to/smaller-capture.jsonl 626 634 637 663 665 --seeds 32 --policy original
+.venv/bin/python -m analysis.replay /path/to/smaller-capture.jsonl 626 634 637 663 665 --seeds 32 --policy tournament
+```
+
 ## Reproduce the held-out runs
 
 Follow the [environment setup](evaluation/README.md) for the three pinned checkouts. Run the commands below from this project root. The JSON records include the seed, seat, entrants, final stacks, decision counts, rejected actions, and local timing for every match. Differences in wall-clock time are expected.
@@ -44,14 +63,14 @@ ENGINE=../class-poker-server
 INDIGO=../team-poker-simulator
 MATIN=../team-poker-v2
 
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-main "$INDIGO" --control team-main --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/mixed.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-main "$INDIGO" --control team-main --field pressure --seed 20000 --seeds 24 --jobs 4 --output evaluation/results/pressure.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-v2 "$MATIN" --control team-v2 --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/mixed-v2.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-main "$INDIGO" --only candidate --field duel-main --seed 21000 --seeds 24 --jobs 4 --output evaluation/results/duel-indigo.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-v2 "$MATIN" --only candidate --field duel-v2 --seed 22000 --seeds 24 --jobs 4 --output evaluation/results/duel-v2.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --team-main "$INDIGO" --team-v2 "$MATIN" --only candidate --field cookoff --seed 23000 --seeds 12 --jobs 4 --output evaluation/results/cookoff.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --control evaluation.ablations:UniformRanges --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/ablation-mixed.json
-"$PY" -m evaluation.benchmark --engine "$ENGINE" --control evaluation.ablations:UniformRanges --field pressure --seed 20000 --seeds 24 --jobs 4 --output evaluation/results/ablation-pressure.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-main "$INDIGO" --control team-main --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/mixed.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-main "$INDIGO" --control team-main --field pressure --seed 20000 --seeds 24 --jobs 4 --output evaluation/results/pressure.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-v2 "$MATIN" --control team-v2 --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/mixed-v2.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-main "$INDIGO" --only candidate --field duel-main --seed 21000 --seeds 24 --jobs 4 --output evaluation/results/duel-indigo.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-v2 "$MATIN" --only candidate --field duel-v2 --seed 22000 --seeds 24 --jobs 4 --output evaluation/results/duel-v2.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --team-main "$INDIGO" --team-v2 "$MATIN" --only candidate --field cookoff --seed 23000 --seeds 12 --jobs 4 --output evaluation/results/cookoff.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --control evaluation.ablations:UniformRanges --field mixed --seed 19000 --seeds 24 --jobs 4 --output evaluation/results/ablation-mixed.json
+"$PY" -m evaluation.benchmark --candidate bot.strategy:PokerBot --engine "$ENGINE" --control evaluation.ablations:UniformRanges --field pressure --seed 20000 --seeds 24 --jobs 4 --output evaluation/results/ablation-pressure.json
 ```
 
 ## Implementation checks

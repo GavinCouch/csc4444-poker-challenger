@@ -20,7 +20,7 @@ def seat(pid, labels, stack, bet):
 def state():
     return {"hand_number": 1, "max_hands": 100, "phase": "PREFLOP", "current_turn": "hero",
             "last_action": {"type": "deal"}, "pot": 30, "current_bet": 20, "minimum_raise": 20,
-            "dealer": "hero", "big_blind_player": "villain", "big_blind": 20,
+            "dealer": "hero", "big_blind_player": "villain", "small_blind": 10, "big_blind": 20,
             "starting_stack": 1000, "community_cards": [],
             "players": [seat("hero", "Ah Ac", 990, 10), seat("villain", "3d 4c", 980, 20)]}
 

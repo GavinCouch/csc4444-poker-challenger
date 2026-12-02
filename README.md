@@ -2,7 +2,7 @@
 
 A Python tournament player for the CSC 4444 WebSocket server. It estimates showdown equity against opponent ranges, prices calls using the pot it can win, and protects a chip lead when the remaining blinds cannot erase it. A C99 Monte Carlo kernel runs locally.
 
-In held-out offline duels, the challenger won **39 of 48** against the original team bot and **26 of 48** against V2. In the six-player table with all three team bots, V2 won **23 of 72**, the challenger **22**, and the original **5**. [Full results and methods](EXPERIMENTS.md)
+The current player won **91 of 288 six-player tournaments** on fresh deals. Matin’s V2 was second with **69** on the same tables. In 108 nine-player tournaments, the current player won **26**, followed by V2 with **24**. The previous challenger won **86/288** and **29/108** when it took the same seat in separate matches. Both paired comparisons have intervals that include zero. These are offline results on the course engine. [First-place study and match data](FIRST_PLACE.md)
 
 ## Run the player
 
@@ -20,21 +20,22 @@ The URL above connects to a server already running on your own computer. To play
 
 The [tournament guide](evaluation/README.md) gives the exact engine and opponent revisions, setup commands, table compositions, and a two-seat command for comparing another bot. The [experiment record](EXPERIMENTS.md) records the policy changes and results. Per-match records reside in [evaluation/results](evaluation/results/).
 
-The core interface is `PokerBot(player_id, seed)`. Call `observe(state)` on broadcasts. Call `decide(state)` on the player’s turn to receive a dictionary such as `{"action": "call"}` or `{"action": "raise", "amount": 120}`. A raise amount is the total contribution for that betting street.
+The current entry is `bot.tournament.TournamentBot(player_id, seed)`. The previous release is available with `--policy original`. Call `observe(state)` on broadcasts. Call `decide(state)` on the player’s turn to receive a dictionary such as `{"action": "call"}` or `{"action": "raise", "amount": 120}`. A raise amount is the total contribution for that betting street.
 
 ## How the policy works
 
 1. **Learn from public actions.** The [strategy](bot/strategy.py) tracks opponent calls, raises and folds using successive snapshots. It keeps preflop and postflop evidence separate and starts estimates with pseudocounts to limit overreaction to a few hands.
 2. **Estimate a share of the pot.** The [evaluator](bot/equity.c) proposes private pockets from the unseen deck, preferring stronger possibilities when public betting supports a tighter range. It evaluates a postflop wager on the community cards present at that wager. It removes sampled cards before dealing the runout, scores seven-card hands and credits each co-winner an equal share.
 3. **Decide how much to risk.** For a call costing `C`, with `P` eligible chips in the pot, the direct break-even equity is `C / (P + C)`. The bot adds a margin when later betting can prevent it from realizing all its equity. It also considers position, stack limits, the minimum legal raise and the likelihood opponents will fold.
-4. **Use the tournament rules.** At the fixed hand limit, the largest final stack wins. If the hero's remaining stack exceeds all enemy stacks plus the current pot and twice the conservative remaining blind budget, folding to bets or checking for free protects first place. The rule assumes a fixed field, fixed blinds and no rebuys.
+4. **Use the tournament rules.** At the fixed hand limit, the largest final stack wins. The player checks or folds when even losing all remaining compulsory blinds would preserve first. With two players left it budgets the exact alternating blinds when their order is known. On the last hand it calls a wager when folding would mathematically rule out first. The rule assumes a fixed field, fixed blinds and no rebuys.
+5. **Estimate who would call a bet.** Against up to four live opponents, the [postflop model](bot/callers.py) prices each bet size against every possible set of callers. It estimates the chance they continue, the chips they could match and its equity against those continuing ranges. If another player is already all-in, it uses the original side-pot handling.
 
 ## Check and replay
 
 ```sh
-.venv/bin/python -m unittest bot.test_policy evaluation.test_benchmark
+.venv/bin/python -m unittest bot.test_policy bot.test_callers bot.test_tournament evaluation.test_benchmark
 .venv/bin/python -m analysis.analyze_matches /path/to/public-table.jsonl --player YOUR_SEAT --hands 58
-.venv/bin/python -m analysis.replay /path/to/public-table.jsonl 634 --seeds 32
+.venv/bin/python -m analysis.replay /path/to/public-table.jsonl 634 --seeds 32 --policy tournament
 ```
 
 For a replay, pass the one-based line of an actual decision in your own capture. The replay rebuilds prior public action history and uses the acting seat’s own cards when the capture later reveals them. The target snapshot contains no opponent faces or later board cards. Replays compare choices at a fixed decision, even if a new policy would have folded earlier. The repository contains the analysis tools and generated tournament records. Class captures stay with the team.

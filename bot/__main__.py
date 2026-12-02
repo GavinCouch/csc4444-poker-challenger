@@ -5,6 +5,7 @@ import json
 import logging
 
 from .strategy import PokerBot, safe_action, turn_key
+from .tournament import TournamentBot
 
 
 async def play(ws, bot, name):
@@ -54,7 +55,8 @@ async def run(args):
     player_id = args.player_id.strip()
     if not player_id:
         raise SystemExit("A nonempty player ID is required")
-    bot = PokerBot(player_id, seed=args.seed)
+    policy = TournamentBot if args.policy == "tournament" else PokerBot
+    bot = policy(player_id, seed=args.seed)
     async with websockets.connect(args.url, open_timeout=10) as ws:
         print(f"Joining as {player_id}", flush=True)
         await play(ws, bot, args.name or player_id)
@@ -64,6 +66,8 @@ def main():
     parser = argparse.ArgumentParser(description="Play in the CSC 4444 class poker server.")
     parser.add_argument("player_id")
     parser.add_argument("url", nargs="?", default="ws://localhost:8000/ws")
+    parser.add_argument("--policy", choices=("tournament", "original"), default="tournament",
+                        help="Choose the tournament challenger or its previous release")
     parser.add_argument("--name", help="Optional display name")
     parser.add_argument("--seed", type=int, default=4444)
     try:

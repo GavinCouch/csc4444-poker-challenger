@@ -24,7 +24,7 @@ TEAM_REVISIONS = {
     "team-v2": ("c50326c9b5601cf05f53cdbba48d714a10265fd2",
                 "027dca3d8a8d99b7b45a750b3a232f057d45b3ff3dc90c6aaaddbc654d99e226"),
 }
-DEFAULT_CANDIDATE = "bot.strategy:PokerBot"
+DEFAULT_CANDIDATE = "bot.tournament:TournamentBot"
 FIELDS = {
     "cookoff": ("team-main", "team-v2", "tight", "loose", "pressure"),
     "nine-seat": ("team-main", "team-v2", "tight", "tight", "loose", "loose", "pressure", "caller"),
@@ -346,7 +346,7 @@ def main():
     field_args.add_argument("--field", choices=FIELDS, default="mixed")
     field_args.add_argument("--duel", metavar="module:Class", help="Compare candidate with another bot, swapping seats")
     parser.add_argument("--seed", type=int, default=8100, help="First integer deck seed")
-    parser.add_argument("--seeds", type=int, default=8, help="Independent deck seeds, six seat rotations each")
+    parser.add_argument("--seeds", type=int, default=8, help="Independent deck seeds, one rotation per seat")
     parser.add_argument("--shuffle-opponents", action="store_true",
                         help="Permute the opponent order once per seed before rotating seats")
     parser.add_argument("--hands", type=int, default=100, help="Match hand cap (official default 100)")

@@ -12,12 +12,12 @@ git -C ../team-poker-simulator checkout --detach f36b59a15245dc745a8c2c8865face8
 git -C ../team-poker-simulator worktree add --detach ../team-poker-v2 c50326c9b5601cf05f53cdbba48d714a10265fd2
 ```
 
-To compare the candidate with Indigo in the same six-player setting, run the following command. Each receives the same starting seat against the same five opponents in a separate match, and the experiment rotates the table through all six seats. Each integer seed supplies a new deck stream. The two paths can diverge after a different action or elimination. Reproducing a control run with `--only control` and then passing its file with `--reuse-control FILE` saves computation when iterating on a candidate.
+To reproduce the original challenger’s development comparison with Indigo in the same six-player setting, run the following command. Each receives the same starting seat against the same five opponents in a separate match, and the experiment rotates the table through all six seats. Each integer seed supplies a new deck stream. The two paths can diverge after a different action or elimination. Reproducing a control run with `--only control` and then passing its file with `--reuse-control FILE` saves computation when iterating on a candidate.
 
 ```sh
 .venv/bin/python -m evaluation.benchmark --engine ../class-poker-server \
-  --team-main ../team-poker-simulator --control team-main --field mixed \
-  --seed 8100 --seeds 12 --hands 100 --jobs 4 --output evaluation/results/mixed.json
+  --candidate bot.strategy:PokerBot --team-main ../team-poker-simulator --control team-main --field mixed \
+  --seed 8100 --seeds 12 --hands 100 --jobs 4 --output evaluation/results/development-mixed.json
 ```
 
 For direct heads-up play, use `--field duel-main --only candidate --team-main ../team-poker-simulator`, or `--field duel-v2 --only candidate --team-v2 ../team-poker-v2`. Each seed then generates two matches with seats reversed. For six-player stress tests, `pressure` has two loose aggressors, two overbetting aggressors, and one tight player. The mixed field has a check/caller, two tight players, one loose aggressor, and one overbetting aggressor. These are synthetic opponents, each acting on legal private snapshots with deterministic seat-specific randomness.
@@ -41,7 +41,7 @@ To verify matched-deal consistency and rejected-action handling, run `CSC4444_EN
 
 ## Held-out suite
 
-The recorded experiments used CPython 3.14.7 and Treys 0.1.8 for both frozen team baselines. Use the same engine checkout and `--hands 100` for every row. The candidate was developed with distinct seeds in the 8100–8415 range. Each row below identifies the complete holdout command after `.venv/bin/python -m evaluation.benchmark --engine ../class-poker-server`. Add `--jobs 4 --output PATH` to keep individual-match records.
+The recorded experiments used CPython 3.14.7 and Treys 0.1.8 for both frozen team baselines. Use the same engine checkout and `--hands 100` for every row. The candidate was developed with distinct seeds in the 8100–8415 range. Each row below identifies the rest of the command after `.venv/bin/python -m evaluation.benchmark --engine ../class-poker-server --candidate bot.strategy:PokerBot`. This selects the original challenger that generated the recorded results. Add `--jobs 4 --output PATH` to keep individual-match records.
 
 | Comparison | Command arguments |
 | --- | --- |

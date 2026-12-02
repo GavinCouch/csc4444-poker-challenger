@@ -5,7 +5,7 @@ From the project root, use Python 3.11 or newer and a C compiler (Clang on macOS
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r bot/requirements.txt
-.venv/bin/python -m unittest bot.test_policy
+.venv/bin/python -m unittest bot.test_policy bot.test_callers bot.test_tournament evaluation.test_benchmark
 .venv/bin/python -m bot gavin-challenger ws://localhost:8000/ws --name "Gavin Challenger" --seed 4444
 ```
 
@@ -18,5 +18,7 @@ The bot reads its own cards, the public board, stack sizes and observed actions.
 A player who raises or calls a wager receives a stronger range. The simulator samples candidate hands and keeps the strongest according to starting-hand quality or the board visible when the action occurred. An opponent who frequently opens gets less credit for another opening raise. The model carries preflop evidence forward and retains the most recent postflop range estimate. These are heuristic estimates from observed actions.
 
 Sizing depends on the number of players in the pot, available chips, position and equity. Against a frequent heads-up opener, the bot can compare the value of a re-raise with calling, using a second estimate against stronger hands that might continue. A short stack prices a call using chips it can actually win. With a guaranteed first-place chip lead through the remaining blinds, the bot checks or folds to preserve that lead.
+
+The default tournament policy also compares several postflop raise sizes against plausible sets of callers. On the last hand it calls if folding would make first place impossible. Add `--policy original` to run the earlier challenger on the same server. [Held-out comparison](../FIRST_PLACE.md)
 
 The WebSocket client suppresses duplicate turns, honors the pause flag and clears its match memory on restart. A rejected action gets one legal check-or-fold fallback on the matching rebroadcast.

@@ -7,6 +7,10 @@ from pathlib import Path
 from statistics import median
 
 from bot.strategy import PokerBot
+from bot.tournament import TournamentBot
+
+
+POLICIES = {"original": PokerBot, "tournament": TournamentBot}
 
 
 def public_replay(path, target_line):
@@ -53,6 +57,8 @@ def main():
     parser.add_argument("capture", type=Path)
     parser.add_argument("lines", nargs="+", type=int, help="one-based decision lines")
     parser.add_argument("--seeds", default=32, type=int)
+    parser.add_argument("--policy", choices=POLICIES, default="original",
+                        help="Replay the original challenger (default) or the tournament policy")
     args = parser.parse_args()
     if args.seeds < 1:
         parser.error("--seeds must be positive")
@@ -61,7 +67,7 @@ def main():
         actions = Counter()
         sizes = []
         for seed in range(args.seeds):
-            policy = PokerBot(hero, seed)
+            policy = POLICIES[args.policy](hero, seed)
             for snapshot in history:
                 policy.observe(snapshot)
             policy.observe(turn)
