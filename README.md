@@ -4,6 +4,8 @@ A Python tournament player for the CSC 4444 WebSocket server. It estimates showd
 
 The current player won **91 of 288 six-player tournaments** on fresh deals. Matin’s V2 was second with **69** on the same tables. In 108 nine-player tournaments, the current player won **26**, followed by V2 with **24**. The previous challenger won **86/288** and **29/108** when it took the same seat in separate matches. Both paired comparisons have intervals that include zero. These are offline results on the course engine. [First-place study and match data](FIRST_PLACE.md)
 
+The released tournament bot also beat Indigo’s original **75–21** in direct heads-up play, with both players taking each starting seat on 48 fresh deck seeds. [Algorithm comparison, class hand and results](INDIGO_COMPARISON.md)
+
 ## Run the player
 
 Use Python 3.11 or newer on macOS or Linux and a C99 compiler such as Clang or GCC. Run these commands in the repository root. The first invocation compiles the bundled kernel **before** opening the WebSocket. Later runs reuse the binary for the current source and architecture.

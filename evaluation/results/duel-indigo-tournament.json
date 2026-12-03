@@ -1,0 +1,2266 @@
+{
+  "candidate_source_sha256": "927aebe392c100f90e6483abc1ae96ef178e80f268221a206ebcba12721f025a",
+  "python_version": "3.14.7",
+  "treys_version": "0.1.8",
+  "upstream": "https://github.com/binaya07/ai-poker-server",
+  "reference_revision": "0382d601433e2ea20939ee89358300232734aca7",
+  "engine_sha256": "f1b1937f94d870e5afab27d29444d4aecb296b795955f08edcc4cec163c56e59",
+  "team_revisions": {
+    "team-main": "f36b59a15245dc745a8c2c8865face88cbb7b52b"
+  },
+  "field": "duel-main",
+  "opponents": [
+    "team-main"
+  ],
+  "candidate": "bot.tournament:TournamentBot",
+  "control": "tight",
+  "first_seed": 48200,
+  "seeds": 48,
+  "settings": {
+    "shuffle_opponents": false,
+    "max_hands": 100,
+    "starting_stack": 1000,
+    "small_blind": 10,
+    "big_blind": 20
+  },
+  "summary": {
+    "candidate": {
+      "sole_firsts": 75,
+      "joint_firsts": 0,
+      "first_share_pct_seed_bootstrap_95pct": [
+        70.83,
+        85.42
+      ],
+      "matches": 96,
+      "mean_ending_chips": 1537.97,
+      "first_share_pct": 78.12,
+      "bust_pct": 21.88,
+      "five_second_timeouts": 0,
+      "rejected_actions": 0,
+      "decisions": 5286,
+      "max_decision_seconds": 0.001069
+    }
+  },
+  "matches": [
+    {
+      "variant": "candidate",
+      "seed": 48200,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 7,
+      "decisions": 23,
+      "max_decision_seconds": 0.000477,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48200,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 5,
+      "max_decision_seconds": 0.000504,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48201,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 5,
+      "max_decision_seconds": 0.000461,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48201,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 1,
+      "decisions": 3,
+      "max_decision_seconds": 0.000198,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48202,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 2,
+      "decisions": 7,
+      "max_decision_seconds": 0.000323,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48202,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 29,
+      "decisions": 93,
+      "max_decision_seconds": 0.000435,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48203,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 16,
+      "decisions": 59,
+      "max_decision_seconds": 0.000575,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48203,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 6,
+      "decisions": 21,
+      "max_decision_seconds": 0.000398,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48204,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 18,
+      "decisions": 56,
+      "max_decision_seconds": 0.000587,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48204,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 4,
+      "max_decision_seconds": 0.000296,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48205,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 4,
+      "decisions": 12,
+      "max_decision_seconds": 0.000376,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48205,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 3,
+      "decisions": 10,
+      "max_decision_seconds": 0.000437,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48206,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        1602,
+        398
+      ],
+      "ending_chips": 1602,
+      "chip_profit": 602,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 301,
+      "max_decision_seconds": 0.001069,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48206,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 32,
+      "decisions": 113,
+      "max_decision_seconds": 0.000645,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48207,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 19,
+      "decisions": 64,
+      "max_decision_seconds": 0.000537,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48207,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 26,
+      "decisions": 82,
+      "max_decision_seconds": 0.000518,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48208,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 8,
+      "decisions": 31,
+      "max_decision_seconds": 0.000556,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48208,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 10,
+      "max_decision_seconds": 0.000476,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48209,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 27,
+      "decisions": 97,
+      "max_decision_seconds": 0.000528,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48209,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 11,
+      "decisions": 42,
+      "max_decision_seconds": 0.000638,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48210,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 6,
+      "decisions": 22,
+      "max_decision_seconds": 0.000564,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48210,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 13,
+      "decisions": 51,
+      "max_decision_seconds": 0.000684,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48211,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 8,
+      "decisions": 25,
+      "max_decision_seconds": 0.00033,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48211,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 64,
+      "decisions": 215,
+      "max_decision_seconds": 0.000735,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48212,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 7,
+      "decisions": 21,
+      "max_decision_seconds": 0.00058,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48212,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 15,
+      "decisions": 51,
+      "max_decision_seconds": 0.000664,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48213,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        1605,
+        395
+      ],
+      "ending_chips": 1605,
+      "chip_profit": 605,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 271,
+      "max_decision_seconds": 0.000762,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48213,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 11,
+      "max_decision_seconds": 0.000382,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48214,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 30,
+      "decisions": 109,
+      "max_decision_seconds": 0.00073,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48214,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 10,
+      "decisions": 35,
+      "max_decision_seconds": 0.000584,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48215,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 1,
+      "decisions": 4,
+      "max_decision_seconds": 0.000449,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48215,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 4,
+      "max_decision_seconds": 0.000446,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48216,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 30,
+      "decisions": 104,
+      "max_decision_seconds": 0.00049,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48216,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 22,
+      "decisions": 75,
+      "max_decision_seconds": 0.000643,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48217,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 11,
+      "decisions": 38,
+      "max_decision_seconds": 0.000766,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48217,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 10,
+      "decisions": 41,
+      "max_decision_seconds": 0.000468,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48218,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 16,
+      "max_decision_seconds": 0.000511,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48218,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 27,
+      "decisions": 97,
+      "max_decision_seconds": 0.000594,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48219,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 11,
+      "max_decision_seconds": 0.000351,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48219,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 30,
+      "decisions": 102,
+      "max_decision_seconds": 0.00069,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48220,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 16,
+      "decisions": 46,
+      "max_decision_seconds": 0.000617,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48220,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 8,
+      "decisions": 27,
+      "max_decision_seconds": 0.000398,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48221,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 29,
+      "decisions": 109,
+      "max_decision_seconds": 0.000622,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48221,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 13,
+      "decisions": 47,
+      "max_decision_seconds": 0.000577,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48222,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 3,
+      "decisions": 11,
+      "max_decision_seconds": 0.000358,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48222,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 17,
+      "decisions": 57,
+      "max_decision_seconds": 0.000581,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48223,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 10,
+      "max_decision_seconds": 0.000467,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48223,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 4,
+      "decisions": 16,
+      "max_decision_seconds": 0.000445,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48224,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 16,
+      "decisions": 47,
+      "max_decision_seconds": 0.000502,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48224,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 4,
+      "max_decision_seconds": 0.000588,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48225,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 7,
+      "decisions": 21,
+      "max_decision_seconds": 0.000422,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48225,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 11,
+      "decisions": 38,
+      "max_decision_seconds": 0.000601,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48226,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 15,
+      "decisions": 58,
+      "max_decision_seconds": 0.000506,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48226,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 6,
+      "decisions": 15,
+      "max_decision_seconds": 0.000354,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48227,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 39,
+      "decisions": 137,
+      "max_decision_seconds": 0.000764,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48227,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 13,
+      "decisions": 48,
+      "max_decision_seconds": 0.000422,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48228,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 21,
+      "decisions": 71,
+      "max_decision_seconds": 0.000564,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48228,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 12,
+      "decisions": 45,
+      "max_decision_seconds": 0.000506,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48229,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 35,
+      "decisions": 113,
+      "max_decision_seconds": 0.000633,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48229,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 13,
+      "decisions": 44,
+      "max_decision_seconds": 0.000574,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48230,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 18,
+      "decisions": 57,
+      "max_decision_seconds": 0.000648,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48230,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        468,
+        1532
+      ],
+      "ending_chips": 1532,
+      "chip_profit": 532,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 295,
+      "max_decision_seconds": 0.000667,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48231,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 8,
+      "decisions": 33,
+      "max_decision_seconds": 0.000457,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48231,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        551,
+        1449
+      ],
+      "ending_chips": 1449,
+      "chip_profit": 449,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 286,
+      "max_decision_seconds": 0.000716,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48232,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 4,
+      "decisions": 17,
+      "max_decision_seconds": 0.00051,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48232,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 15,
+      "max_decision_seconds": 0.00045,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48233,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 2,
+      "decisions": 4,
+      "max_decision_seconds": 0.000304,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48233,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 2,
+      "decisions": 6,
+      "max_decision_seconds": 0.000365,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48234,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 5,
+      "decisions": 20,
+      "max_decision_seconds": 0.000558,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48234,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 7,
+      "decisions": 29,
+      "max_decision_seconds": 0.000586,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48235,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 4,
+      "decisions": 8,
+      "max_decision_seconds": 0.000403,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48235,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 3,
+      "decisions": 7,
+      "max_decision_seconds": 0.000404,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48236,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 1,
+      "decisions": 5,
+      "max_decision_seconds": 0.000331,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48236,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 1,
+      "decisions": 5,
+      "max_decision_seconds": 0.000405,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48237,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 3,
+      "decisions": 9,
+      "max_decision_seconds": 0.000586,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48237,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 10,
+      "decisions": 35,
+      "max_decision_seconds": 0.00046,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48238,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        1457,
+        543
+      ],
+      "ending_chips": 1457,
+      "chip_profit": 457,
+      "first_share": 1.0,
+      "hands_at_table": 100,
+      "decisions": 263,
+      "max_decision_seconds": 0.000472,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48238,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 3,
+      "decisions": 12,
+      "max_decision_seconds": 0.000392,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48239,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 5,
+      "decisions": 15,
+      "max_decision_seconds": 0.000403,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48239,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 2,
+      "decisions": 6,
+      "max_decision_seconds": 0.000346,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48240,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 2,
+      "decisions": 4,
+      "max_decision_seconds": 0.000582,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48240,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 2,
+      "decisions": 7,
+      "max_decision_seconds": 0.000525,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48241,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 10,
+      "decisions": 35,
+      "max_decision_seconds": 0.000676,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48241,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 7,
+      "decisions": 25,
+      "max_decision_seconds": 0.000551,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48242,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 12,
+      "decisions": 40,
+      "max_decision_seconds": 0.000387,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48242,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 11,
+      "max_decision_seconds": 0.000457,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48243,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 45,
+      "decisions": 154,
+      "max_decision_seconds": 0.000692,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48243,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 12,
+      "decisions": 45,
+      "max_decision_seconds": 0.000423,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48244,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 24,
+      "decisions": 75,
+      "max_decision_seconds": 0.000776,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48244,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 13,
+      "decisions": 44,
+      "max_decision_seconds": 0.00058,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48245,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 4,
+      "decisions": 13,
+      "max_decision_seconds": 0.000425,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48245,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 9,
+      "decisions": 32,
+      "max_decision_seconds": 0.000475,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48246,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 39,
+      "decisions": 131,
+      "max_decision_seconds": 0.00075,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48246,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 0,
+      "chip_profit": -1000,
+      "first_share": 0.0,
+      "hands_at_table": 39,
+      "decisions": 138,
+      "max_decision_seconds": 0.000415,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48247,
+      "seat": 0,
+      "entrants": [
+        "bot.tournament:TournamentBot",
+        "team-main"
+      ],
+      "final_stacks": [
+        2000,
+        0
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 11,
+      "decisions": 35,
+      "max_decision_seconds": 0.000563,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    },
+    {
+      "variant": "candidate",
+      "seed": 48247,
+      "seat": 1,
+      "entrants": [
+        "team-main",
+        "bot.tournament:TournamentBot"
+      ],
+      "final_stacks": [
+        0,
+        2000
+      ],
+      "ending_chips": 2000,
+      "chip_profit": 1000,
+      "first_share": 1.0,
+      "hands_at_table": 21,
+      "decisions": 65,
+      "max_decision_seconds": 0.0005,
+      "hero_timeouts": 0,
+      "all_timeouts_by_seat": {},
+      "hero_rejected_actions": 0,
+      "all_rejections_by_seat": {}
+    }
+  ],
+  "candidate_table_standings": {
+    "bot.tournament:TournamentBot": {
+      "seat_finishes": 96,
+      "first_share_pct": 78.12,
+      "mean_ending_chips": 1537.97
+    },
+    "team-main": {
+      "seat_finishes": 96,
+      "first_share_pct": 21.88,
+      "mean_ending_chips": 462.03
+    }
+  }
+}
